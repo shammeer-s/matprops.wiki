@@ -1,4 +1,3 @@
-# Matprops
 **matprops** is a Python library for visualizing proportional data. It is build above matplotlib (the visualization library). Understanding proportional data is quite easy but when it comes to bigger picture we lack of seeing everything 
 
 ## Installation
