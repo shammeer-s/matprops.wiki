@@ -47,7 +47,7 @@ Simple square area proportional charts are capable of showing some insights thro
 pt.AreaProp(dataset, "Men (%)", labels=True, title="Country", description="Capital")
 ```
 
-![Output](output.png)
+![Output](https://raw.githubusercontent.com/shammeer-s/matprops/master/output.png)
 
 Try customizing the graph with everything possible
 
